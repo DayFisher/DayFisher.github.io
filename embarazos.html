@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Prevención de Embarazos y Enfermedades</title>
+  <link rel="icon" href="embarazada.png">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #cfa8ff, #d5e3ff, #ffe1f0);
+      margin: 0;
+      padding: 20px;
+      color: #222;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      color: #4b1ca3;
+      text-align: center;
+      font-size: 3rem;
+      margin-bottom: 40px;
+      text-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      animation: fadeIn 1.2s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .banner {
+      background: linear-gradient(135deg, #6630b3, #a04bff);
+      color: white;
+      padding: 15px;
+      border-radius: 15px;
+      text-align: center;
+      font-size: 1.3rem;
+      margin-bottom: 30px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+      animation: glow 2s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { box-shadow: 0 0 10px #a86cff; }
+      to { box-shadow: 0 0 25px #d1b3ff; }
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      margin-bottom: 35px;
+      border-radius: 20px;
+      box-shadow: 0 5px 18px rgba(0,0,0,0.12);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      position: relative;
+      overflow: hidden;
+      animation: appear 0.8s ease;
+    }
+
+    @keyframes appear {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      top: -60px;
+      right: -60px;
+      width: 150px;
+      height: 150px;
+      background: rgba(163, 116, 255, 0.15);
+      border-radius: 50%;
+      filter: blur(10px);
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 15px;
+      margin-bottom: 15px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    }
+
+    h2 {
+      color: #4b6cc1;
+      margin-top: 0;
+      font-size: 1.8rem;
+    }
+
+    ul li {
+      margin-bottom: 10px;
+      padding-left: 5px;
+    }
+
+    footer {
+      margin-top: 40px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #333;
+      opacity: 0.9;
+      padding-bottom: 20px;
+    }
+
+    .float-circle {
+      position: absolute;
+      width: 120px;
+      height: 120px;
+      background: rgba(255, 255, 255, 0.25);
+      border-radius: 50%;
+      top: -30px;
+      left: -30px;
+      filter: blur(15px);
+    }
+
+    .hero-banner {
+      width: 100%;
+      height: 250px;
+      border-radius: 20px;
+      overflow: hidden;
+      position: relative;
+      margin-bottom: 35px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+      animation: appear 1s ease;
+    }
+
+    .hero-banner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: brightness(70%);
+    }
+
+    .hero-text {
+      position: absolute;
+      bottom: 15px;
+      left: 20px;
+      color: white;
+      font-size: 1.8rem;
+      font-weight: 600;
+      text-shadow: 0 3px 8px rgba(0,0,0,0.7);
+      letter-spacing: 1px;
+    }
+
+</style>
+</head>
+<body>
+
+  <!-- Banner con imagen -->
+  <div class="hero-banner">
+    <img src="banner 3.JPG" alt="Banner sobre salud sexual y prevención">
+    <div class="hero-text">Información · Cuidado · Prevención</div>
+  </div>
+
+  <div class="float-circle"></div>
+
+  <div class="banner">
+    La educación sexual integral proporciona herramientas para tomar decisiones seguras,
+    prevenir embarazos no deseados y reducir el riesgo de contraer enfermedades de transmisión sexual.
+  </div>
+
+  <h1>Embarazos no deseados, Enfermedades y Prevención</h1>
+
+  <!-- EMBARAZOS NO DESEADOS -->
+  <div class="card">
+    <img src="embarazo no deseado.jpg" alt="Embarazo no deseado">
+    <h2>¿Qué son los embarazos no deseados?</h2>
+    <p style="text-align: justify;">
+      Se considera embarazo no deseado cuando ocurre sin planificación o en un momento de la vida donde
+      la persona no está preparada emocional, social o económicamente para asumir la maternidad o la paternidad.
+      Este fenómeno afecta principalmente a adolescentes y jóvenes, ya que muchas veces no cuentan con información,
+      apoyo ni acceso adecuado a métodos anticonceptivos.
+      <br><br>
+      Entre las causas más comunes están la falta de educación sexual integral, relaciones sin protección,
+      la presión social, mitos sobre la sexualidad, el uso incorrecto de anticonceptivos y, en algunos casos, la falta de consentimiento.
+    </p>
+    <ul>
+      <li>Puede generar ansiedad, depresión y abandono escolar.</li>
+      <li>Incrementa el riesgo de complicaciones durante el embarazo adolescente.</li>
+      <li>Afecta proyectos profesionales, educativos y económicos.</li>
+      <li>La planificación familiar ayuda a decidir cuándo y cómo vivir la maternidad/paternidad.</li>
+    </ul>
+  </div>
+
+  <!-- ENFERMEDADES DE TRANSMISIÓN SEXUAL -->
+  <div class="card">
+    <img src="ETS.png" alt="Enfermedades de transmisión sexual">
+    <h2>Enfermedades de Transmisión Sexual (ETS)</h2>
+    <p style="text-align: justify;">
+      Las ETS son infecciones que se transmiten principalmente por contacto sexual vaginal, oral o anal sin protección.
+      Algunas son causadas por bacterias (como la gonorrea o la sífilis), otras por virus (como el VIH o el VPH) y algunas por parásitos.
+      <br><br>
+      Muchas ETS no presentan síntomas en etapas iniciales, por lo que una persona puede transmitirlas sin saberlo. 
+      La falta de tratamiento puede causar problemas graves como infertilidad, daños en órganos, cáncer cervicouterino, e incluso la muerte en casos como el VIH si no se controla adecuadamente.
+    </p>
+    <ul>
+      <li>El VPH puede producir verrugas genitales y distintos tipos de cáncer.</li>
+      <li>La clamidia es común en adolescentes y puede causar infertilidad.</li>
+      <li>La sífilis atraviesa etapas peligrosas si no se trata.</li>
+      <li>El VIH no tiene cura, pero puede controlarse con tratamiento.</li>
+      <li>Las revisiones médicas regulares son esenciales.</li>
+    </ul>
+  </div>
+
+  <!-- PREVENCIÓN -->
+  <div class="card">
+    <img src="prevencion.jpg" alt="Prevención sexual">
+    <h2>Prevención</h2>
+    <p style="text-align: justify;">
+      La mejor manera de prevenir embarazos no deseados y ETS es mediante educación sexual integral,
+      comunicación, responsabilidad y uso adecuado de métodos anticonceptivos.
+      La prevención también implica conocer los riesgos, identificar conductas seguras y comprender
+      que la salud sexual es un derecho que todas las personas deben ejercer de manera plena y consciente.
+    </p>
+    <ul>
+      <li>Uso correcto del condón masculino o femenino en cada relación sexual.</li>
+      <li>Anticonceptivos hormonales (píldoras, implantes, inyecciones, parches).</li>
+      <li>Métodos de larga duración como el DIU.</li>
+      <li>Vacunación contra el VPH y hepatitis B.</li>
+      <li>Evitar relaciones bajo presión o sin consentimiento claro.</li>
+      <li>Evitar combinar alcohol excesivo con actividad sexual, pues reduce el autocuidado.</li>
+      <li>Visitas periódicas a centros de salud para orientación y pruebas.</li>
+    </ul>
+  </div>
+
+  <!-- CUIDADO Y RESPONSABILIDAD -->
+  <div class="card">
+    <img src="cuidado.jpg" alt="Cuidado sexual responsable">
+    <h2>Cuidado y responsabilidad</h2>
+    <p style="text-align: justify;">
+      El cuidado y la responsabilidad sexual se refieren a todas las acciones y decisiones que una persona toma para proteger su salud física, emocional y la de su pareja al momento de ejercer su vida sexual. Implica informarse, tomar decisiones conscientes y actuar con respeto hacia uno mismo y hacia los demás. Esto incluye conocer cómo funcionan los métodos anticonceptivos, usarlos correctamente, prevenir infecciones de transmisión sexual (ITS), establecer límites claros y asegurarse de que cualquier relación sexual ocurra siempre con consentimiento mutuo. También significa ser honesto sobre riesgos, estado de salud, intención de la relación y las consecuencias que puede tener una actividad sexual.
+      <br><br>
+      Ser sexualmente responsable no es solo “cuidarse para no embarazarse”, sino asumir que la sexualidad tiene implicaciones emocionales, sociales y de salud. Implica tener comunicación abierta con la pareja, respetar decisiones, no presionar al otro, evitar situaciones de riesgo y acudir a atención médica cuando sea necesario. En pocas palabras: información + prevención + respeto + consentimiento. Si falta una de esas partes, no hay responsabilidad sexual real.
